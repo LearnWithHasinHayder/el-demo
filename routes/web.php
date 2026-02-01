@@ -9,6 +9,6 @@ Route::get('/', function () {
 
 
 Route::get('/demo', [DemoController::class, 'index']);
-Route::get('/profile-entry',[DemoController::class,'profileEntry']);
-Route::get('/update',[DemoController::class,'update']);
-Route::get('/rel',[DemoController::class,'rellationDemo']);
+// Route::get('/profile-entry',[DemoController::class,'profileEntry']);
+// Route::get('/update',[DemoController::class,'update']);
+// Route::get('/rel',[DemoController::class,'rellationDemo']);

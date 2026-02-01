@@ -5,7 +5,10 @@ namespace Database\Seeders;
 use App\Models\User;
 use Illuminate\Database\Console\Seeds\WithoutModelEvents;
 use Illuminate\Database\Seeder;
-use App\Models\Book;
+use App\Models\Tag;
+use App\Models\PhoneNumber;
+use App\Models\Post;
+use App\Models\Profile;
 
 class DatabaseSeeder extends Seeder
 {
@@ -23,6 +26,13 @@ class DatabaseSeeder extends Seeder
         //     'email' => 'test@example.com',
         // ]);
 
-        Book::factory(50)->create();
+        $tags = Tag::factory(10)->create();
+        User::factory()
+        ->count(10)
+        ->has(Profile::factory())
+        ->has(PhoneNumber::factory()->count(rand(1, 3)))
+        ->has(Post::factory()->count(rand(2,6))->hasAttached($tags->random()))
+        ->create();
+
     }
 }

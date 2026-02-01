@@ -25,5 +25,14 @@
         "created_at": "2026-02-01T15:47:19+00:00",
         "locked": false,
         "note": null
+    },
+    {
+        "id": 4,
+        "name": "advanced",
+        "path": "/Users/hasinhayder/Projects/IC/laravel/b4/eloquent-demo/storage/tyro-checkpoints/advanced.sqlite",
+        "size": 126976,
+        "created_at": "2026-02-01T16:26:54+00:00",
+        "locked": false,
+        "note": "Advanced Table Relationship"
     }
 ]
